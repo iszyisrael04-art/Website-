@@ -1,16 +1,9 @@
-# MIRASTATE — Property & Realty
+# MIRASTATE Website
 
-Responsive static real-estate website prototype.
+Responsive multi-page static real-estate website with emerald and champagne-gold branding.
 
-## Included
-- Houses, apartments, shops, offices and land categories
-- Property cards with sample pricing and Unsplash photography
-- Search filters for type, location, sale/rent and maximum budget
-- Mobile-responsive layout, contact and property submission forms
-- WhatsApp contact link
+Pages: Home, Properties, Houses, Apartments, Shops & Offices, Land, About, Agents and Contact.
 
-## Before launch
-Replace the placeholder WhatsApp number (2340000000000) and email (hello@mirastate.com), and replace sample listings/prices with verified listings. Forms currently open the visitor's email app; connect a secure backend before accepting customer enquiries. Property images are served from Unsplash.
+Open index.html to preview. Keep the assets folder alongside all pages.
 
-## GitHub Pages
-The Pages workflow in .github/workflows/pages.yml deploys the root directory when pushed to main. In GitHub, check Settings → Pages and select GitHub Actions as the build source if prompted.
+Before launch: replace demonstration listings, prices, locations and photos with verified inventory; add the official WhatsApp number and confirmed business contact details; review legal and privacy information. Listings are sample content, not confirmed availability. No live inventory, accounts, payments or admin dashboard are included.
